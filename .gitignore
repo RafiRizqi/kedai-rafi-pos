@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vite/
+hub/data/
+hub/*.exe
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.tsbuildinfo
+.env
+.env.local

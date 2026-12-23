@@ -1,0 +1,7 @@
+packages:
+  - 'pos-ui'
+  - 'packages/*'
+
+allowBuilds:
+  esbuild: true
+
